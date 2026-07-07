@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable sibamaiconrev
+drawable usericon
+font sniglet_bold
+font sniglet_reg
+font titilium_bold
+font titilium_italic
+font titilium_reg
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+string button_greet
+string greeting_subtitle
+string greeting_title
+string input_hint
+style Theme.HelloWorld

@@ -1,0 +1,65 @@
+com.example.helloworld.app-jetified-graphics-path-1.0.1-0 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\0709a431368a70e969ec01b7e5129b06\workspace\transformed\jetified-graphics-path-1.0.1\res
+com.example.helloworld.app-jetified-material-icons-core-release-1 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\1605dd8d949ffbb0e421c759cb8c7d82\workspace\transformed\jetified-material-icons-core-release\res
+com.example.helloworld.app-jetified-ui-util-release-2 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\17447c9c0ea1577ef129ae69d93c126c\workspace\transformed\jetified-ui-util-release\res
+com.example.helloworld.app-fragment-1.3.6-3 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\1b68a2ea393bfb417516d0ea42c0ebb0\workspace\transformed\fragment-1.3.6\res
+com.example.helloworld.app-jetified-ui-text-release-4 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\2b0ecde7018d27c9c7e16866fae36f6f\workspace\transformed\jetified-ui-text-release\res
+com.example.helloworld.app-jetified-foundation-layout-release-5 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\2d8fa55eeae11af01d7b017cb9ae1e71\workspace\transformed\jetified-foundation-layout-release\res
+com.example.helloworld.app-jetified-lifecycle-livedata-core-ktx-2.8.7-6 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\2f88459fdc0887d753080714683e179e\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\res
+com.example.helloworld.app-jetified-material-release-7 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\2f9ad9fa26612249b93ef412920e8c35\workspace\transformed\jetified-material-release\res
+com.example.helloworld.app-material-1.12.0-8 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\42cb88b7063b68f59dab33b05e9f19c9\workspace\transformed\material-1.12.0\res
+com.example.helloworld.app-jetified-ui-tooling-preview-release-9 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\449a97aad69e8d66b2932bff455b8224\workspace\transformed\jetified-ui-tooling-preview-release\res
+com.example.helloworld.app-jetified-runtime-saveable-release-10 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\489cc16f966cffef755a88e096002fae\workspace\transformed\jetified-runtime-saveable-release\res
+com.example.helloworld.app-jetified-emoji2-views-helper-1.3.0-11 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\498a2271cc0bcdce57ae8e0e1efc2517\workspace\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.helloworld.app-jetified-material-ripple-release-12 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\57a886c353ce931af996db198cb20a19\workspace\transformed\jetified-material-ripple-release\res
+com.example.helloworld.app-jetified-lifecycle-process-2.8.7-13 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\58eb1d02a0a012e17d67b0f6d0b373b5\workspace\transformed\jetified-lifecycle-process-2.8.7\res
+com.example.helloworld.app-jetified-lifecycle-viewmodel-release-14 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\62efdbf260165ce63db9079f1cba9b8c\workspace\transformed\jetified-lifecycle-viewmodel-release\res
+com.example.helloworld.app-jetified-customview-poolingcontainer-1.0.0-15 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\63c40c840b342be0001c4c06920a9452\workspace\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.helloworld.app-lifecycle-livedata-2.8.7-16 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\63f460217df0a0f6480c456f34c96e6f\workspace\transformed\lifecycle-livedata-2.8.7\res
+com.example.helloworld.app-jetified-startup-runtime-1.1.1-17 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\6e13787e79e7adc6324d9ec4b34bcee3\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.example.helloworld.app-jetified-ui-tooling-release-18 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\716a648cf5d964d1bc24122f05897e88\workspace\transformed\jetified-ui-tooling-release\res
+com.example.helloworld.app-coordinatorlayout-1.1.0-19 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\73d6b6156e0786325fba679498a8491a\workspace\transformed\coordinatorlayout-1.1.0\res
+com.example.helloworld.app-constraintlayout-2.0.1-20 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\766bc97ad7ca15e40b02031279fe4b05\workspace\transformed\constraintlayout-2.0.1\res
+com.example.helloworld.app-jetified-annotation-experimental-1.4.1-21 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\7bacdd968aaca9c3e2618cdc15787d72\workspace\transformed\jetified-annotation-experimental-1.4.1\res
+com.example.helloworld.app-core-1.15.0-22 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\7c487d3423f9ae2bfb2e3baca2c0d5c9\workspace\transformed\core-1.15.0\res
+com.example.helloworld.app-appcompat-1.6.1-23 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\7d1e54884b3860005f7d4ea0f9a0e30f\workspace\transformed\appcompat-1.6.1\res
+com.example.helloworld.app-lifecycle-livedata-core-2.8.7-24 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\903b806893a8693c2102cd0fed781253\workspace\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.helloworld.app-jetified-animation-release-25 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\909e070f961ab2165aea957e407bdbfe\workspace\transformed\jetified-animation-release\res
+com.example.helloworld.app-jetified-activity-compose-1.10.0-26 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\974d41922b3dd7455716ff33a0dddc8c\workspace\transformed\jetified-activity-compose-1.10.0\res
+com.example.helloworld.app-jetified-activity-1.10.0-27 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\97559a274c40506de23a9962c2e87b97\workspace\transformed\jetified-activity-1.10.0\res
+com.example.helloworld.app-jetified-emoji2-1.3.0-28 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\a69bc66bfef2e24dfa5d41b42005f68a\workspace\transformed\jetified-emoji2-1.3.0\res
+com.example.helloworld.app-core-runtime-2.2.0-29 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\a7c17ee7380926506fbd766ba73aba47\workspace\transformed\core-runtime-2.2.0\res
+com.example.helloworld.app-jetified-lifecycle-runtime-compose-release-30 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\a9567dc72eb2770dd17c2624fb8b944a\workspace\transformed\jetified-lifecycle-runtime-compose-release\res
+com.example.helloworld.app-jetified-material-icons-extended-release-31 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\ac2b7893c9498daf3f3d57fba95a5f59\workspace\transformed\jetified-material-icons-extended-release\res
+com.example.helloworld.app-jetified-tracing-1.2.0-32 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\b3fcbff90eb66fd8adee89e5723f6408\workspace\transformed\jetified-tracing-1.2.0\res
+com.example.helloworld.app-cardview-1.0.0-33 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\b4a74b310ade042f5b7beac1eb325dac\workspace\transformed\cardview-1.0.0\res
+com.example.helloworld.app-jetified-viewpager2-1.0.0-34 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\b545d2ecfa492a0e5edaed61e4adf18e\workspace\transformed\jetified-viewpager2-1.0.0\res
+com.example.helloworld.app-jetified-ui-release-35 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\b955f4107c7bb0b89b4a2abddf846ff8\workspace\transformed\jetified-ui-release\res
+com.example.helloworld.app-drawerlayout-1.1.1-36 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\bc701af845bd51c31692987b52686565\workspace\transformed\drawerlayout-1.1.1\res
+com.example.helloworld.app-jetified-ui-geometry-release-37 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\bf564615dd829989dcb3726cd95fdecf\workspace\transformed\jetified-ui-geometry-release\res
+com.example.helloworld.app-jetified-lifecycle-viewmodel-savedstate-2.8.7-38 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\c30240dca6c384cfe4cccf6e79670c93\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.helloworld.app-jetified-appcompat-resources-1.6.1-39 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\c324a6d76c0b10db5196fa74715fa963\workspace\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.helloworld.app-jetified-core-ktx-1.15.0-40 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\c35abb4b8e612209fda47611385b23b2\workspace\transformed\jetified-core-ktx-1.15.0\res
+com.example.helloworld.app-jetified-savedstate-ktx-1.2.1-41 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\c908163720eba8ca434a75f71b842176\workspace\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.helloworld.app-jetified-animation-core-release-42 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\ce2f2b571eceb2fd2d3ad902cd298866\workspace\transformed\jetified-animation-core-release\res
+com.example.helloworld.app-jetified-ui-tooling-data-release-43 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d03441f7392dc9660f9025484c8d5004\workspace\transformed\jetified-ui-tooling-data-release\res
+com.example.helloworld.app-jetified-lifecycle-viewmodel-ktx-2.8.7-44 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d17e4a4d2443bee71703ea2f66355be3\workspace\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\res
+com.example.helloworld.app-jetified-ui-graphics-release-45 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d46c8c3b74611e40fc2fa04ed6f2d130\workspace\transformed\jetified-ui-graphics-release\res
+com.example.helloworld.app-jetified-ui-test-manifest-1.7.6-46 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d6ac3c66a8f145746873b2c08cb16132\workspace\transformed\jetified-ui-test-manifest-1.7.6\res
+com.example.helloworld.app-jetified-lifecycle-runtime-ktx-release-47 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d70f35efd2fb95e468d802f7349a9bef\workspace\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.example.helloworld.app-recyclerview-1.1.0-48 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d798c1153990fda7ab16b9bb5ede66c6\workspace\transformed\recyclerview-1.1.0\res
+com.example.helloworld.app-jetified-savedstate-1.2.1-49 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\d89d0a3fe8d053acd1ff234192f7839a\workspace\transformed\jetified-savedstate-1.2.1\res
+com.example.helloworld.app-transition-1.5.0-50 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\deb3ff9b1817efaf4f641a0cfdf792a3\workspace\transformed\transition-1.5.0\res
+com.example.helloworld.app-jetified-material3-release-51 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\e92830a136c24804650e3565928e67df\workspace\transformed\jetified-material3-release\res
+com.example.helloworld.app-jetified-profileinstaller-1.4.0-52 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\ebbfb8671e0a4b0ce9bc0738a8bb1ffd\workspace\transformed\jetified-profileinstaller-1.4.0\res
+com.example.helloworld.app-jetified-lifecycle-runtime-release-53 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\ed28a905f4ef5f7db7b448f9134fc03d\workspace\transformed\jetified-lifecycle-runtime-release\res
+com.example.helloworld.app-jetified-foundation-release-54 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\ed8bce66001b9f80cd3b12ddea9f861d\workspace\transformed\jetified-foundation-release\res
+com.example.helloworld.app-jetified-runtime-release-55 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\f267c5e199fcf70937f7c4934a7a1476\workspace\transformed\jetified-runtime-release\res
+com.example.helloworld.app-jetified-ui-unit-release-56 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\f2e0f9fbf162ee6a29875a090d2cebbf\workspace\transformed\jetified-ui-unit-release\res
+com.example.helloworld.app-jetified-activity-ktx-1.10.0-57 C:\Users\ASUS\.gradle\caches\9.3.0\transforms\f4b1784e3872f47aa5768e4e5f98d5fe\workspace\transformed\jetified-activity-ktx-1.10.0\res
+com.example.helloworld.app-pngs-58 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\build\generated\res\pngs\debug
+com.example.helloworld.app-resValues-59 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\build\generated\res\resValues\debug
+com.example.helloworld.app-packageDebugResources-60 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.helloworld.app-packageDebugResources-61 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.helloworld.app-debug-62 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.helloworld.app-debug-63 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\src\debug\res
+com.example.helloworld.app-main-64 D:\SEMESTER 6\PEMROGRAMAN MOBILE\pertemuan 13 juni 2026\tugas\HelloWorldAndroid_13062026\HelloWorldAndroid\app\src\main\res
